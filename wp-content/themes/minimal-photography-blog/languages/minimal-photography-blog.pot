@@ -1,0 +1,152 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Minimal Photography Blog\n"
+"POT-Creation-Date: 2025-11-05 12:48+0100\n"
+"PO-Revision-Date: 2025-11-05 12:48+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: Poedit 3.7\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: style.css\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+
+#. Theme Name of the plugin/theme
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:65
+msgid "Minimal Photography Blog"
+msgstr ""
+
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:152
+msgid "Home Page Header Color"
+msgstr ""
+
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:168
+msgid "Blog Archive Header Color"
+msgstr ""
+
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:184
+msgid "Blog Post Card Body Color"
+msgstr ""
+
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:200
+msgid "Blog Post Card Overlay Color"
+msgstr ""
+
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:225
+msgid "Portfolio Page Header Color"
+msgstr ""
+
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:241
+msgid "Single Portfolio Header Color"
+msgstr ""
+
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:256
+msgid "Portfolio Post Card Font Size"
+msgstr ""
+
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:258
+msgid "Number in PX"
+msgstr ""
+
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:274
+msgid "Portfolio Post Card Body Color"
+msgstr ""
+
+#: minimal-photography-blog-customizer/minimal-photography-blog-customizer.php:290
+msgid "Portfolio Post Card Overlay Color"
+msgstr ""
+
+#: preview-content/admin-redirect.php:24
+msgid "Minimalio Dashboard"
+msgstr ""
+
+#: preview-content/admin-redirect.php:32
+msgid "Welcome to Minimal Photography Blog!"
+msgstr ""
+
+#: preview-content/admin-redirect.php:33
+msgid "Child theme of Minimalio"
+msgstr ""
+
+#: preview-content/admin-redirect.php:35
+msgid ""
+"Minimal Photography Blog extends Minimalio with additional Theme "
+"Settings."
+msgstr ""
+
+#: preview-content/admin-redirect.php:37
+msgid "Please, check out this tutorial for using this child theme."
+msgstr ""
+
+#: preview-content/admin-redirect.php:40
+msgid "Minimal Photography Blog Tutorial"
+msgstr ""
+
+#: preview-content/admin-redirect.php:44
+msgid "View Demo Site"
+msgstr ""
+
+#: preview-content/admin-redirect.php:49
+msgid "Minimal Photography Blog Theme Screenshot"
+msgstr ""
+
+#: preview-content/welcome-notice.php:46
+#, php-format
+msgid "Thank you for using %s!"
+msgstr ""
+
+#: preview-content/welcome-notice.php:47
+msgid ""
+"You are using a child theme based on Minimalio. Please checkout the "
+"Minimalio admin page, where you can find the demos, tutorials and more."
+msgstr ""
+
+#: preview-content/welcome-notice.php:48
+msgid ""
+"And please, also check out the video tutorial how to achieve the exact look "
+"of this theme!"
+msgstr ""
+
+#: preview-content/welcome-notice.php:49
+#, php-format
+msgid "%s Theme Screenshot"
+msgstr ""
+
+#: preview-content/welcome-notice.php:59
+msgid "How to Set Up Video Tutorial"
+msgstr ""
+
+#: preview-content/welcome-notice.php:62
+msgid "Minimalio Admin Page"
+msgstr ""
+
+#. Theme URI of the plugin/theme
+msgid "https://minimalio.org"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Minimal Photography Blog is a child theme built on Minimalio, "
+"offering a sleek and uncluttered WordPress solution designed specifically "
+"for photographers who want to showcase their work in a clean, distraction-"
+"free environment. This theme provides an elegant, fast-performing platform "
+"that puts your photography at the forefront, allowing your images to speak "
+"for themselves."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "mikulas-k"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://mikulaskarpeta.net/en"
+msgstr ""
